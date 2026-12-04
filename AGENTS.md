@@ -15,3 +15,4 @@ Start with the [knowledge-base directory guide](docs/README.md) to find existing
 - Check current behavior against the source. Treat design drafts as proposals.
 - Update the relevant knowledge-base entry when a change affects a documented interface, setup step, or architectural decision. Link new docs from their directory index.
 - Run the relevant checks from the contribution guide and report what you verified.
+- Use Conventional Commits when committing changes, including any applicable maintainer override. [Commit message guide](docs/references/conventional-commits.md)

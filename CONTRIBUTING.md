@@ -25,6 +25,10 @@ python3 -m venv .venv
 3. Run `git diff --check` and the repository checks below. For Python changes, exercise the affected behavior when it has a runnable entry point. The [Lesson Engine smoke script](services/lesson-engine/README.md#run-the-openai-smoke-script) is optional and makes a live API request.
 4. In the pull request, summarize the change, list the checks you ran, and note any verification gaps.
 
+## Commit messages
+
+Use Conventional Commits for repository commits and follow any applicable maintainer override. [Commit message guide](docs/references/conventional-commits.md)
+
 ## Repository checks
 
 The [repository checks workflow](.github/workflows/checks.yml) checks Python syntax, internal Markdown links, and knowledge-base index coverage on pushes and pull requests. Run the same checks locally from the repository root with the virtual environment's interpreter.
