@@ -37,3 +37,14 @@ The [repository checks workflow](.github/workflows/checks.yml) checks Python syn
 ```
 
 On macOS and Linux, use `.venv/bin/python` with the same arguments.
+
+## Test coverage
+
+Python application code under `services/` requires 100% line and branch coverage. Put `unittest` suites under `tests/`. The [coverage workflow](.github/workflows/coverage.yml) runs when service Python, tests, the Python version, or runtime dependencies change.
+
+After installing the runtime and [development dependencies](requirements-dev.txt), run the suite and enforce the threshold locally with the same interpreter.
+
+```powershell
+.\.venv\Scripts\python.exe -B -m coverage run -m unittest discover -s tests
+.\.venv\Scripts\python.exe -B -m coverage report
+```

@@ -1,0 +1,8 @@
+[run]
+branch = True
+source = services
+
+[report]
+fail_under = 100
+include_namespace_packages = True
+show_missing = True
