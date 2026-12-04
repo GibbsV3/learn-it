@@ -13,3 +13,15 @@ The Engine needs to recieve a lesson request, create the lesson plan, and then r
     - Maybe a skill to define the output required in a lesson plan
     - Maybe another skill to break down lesson requests into steps?
     
+
+
+## Lesson Plan Reqs
+What consists of a good lesson plan?
+
+Needs to breakdown an entire topic into sessions with goals for each session.
+
+Needs to identify all concepts that need to be taught.
+
+Needs to be specific to each user's learning preferences
+
+Needs an input for the level of proficiency required
