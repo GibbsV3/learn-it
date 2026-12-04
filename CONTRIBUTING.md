@@ -1,0 +1,26 @@
+# Contributing to Learn-it
+
+## Local setup
+
+Use the Python version pinned in [`.python-version`](.python-version). Create a virtual environment and install the dependencies from the repository root.
+
+### Windows PowerShell
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+### macOS and Linux
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+## Changes and verification
+
+1. Use the [knowledge-base directory guide](docs/README.md) to find existing docs and choose where new docs belong. Use an [execution plan](docs/exec-plans/index.md) when work needs to be tracked across sessions or reviewed in stages.
+2. Update the docs in the same change when you alter an interface, a setup step, or an architectural decision. Link new docs from their directory index.
+3. Run `git diff --check`. For Python changes, exercise the affected behavior when it has a runnable entry point. The [Lesson Engine smoke script](services/lesson-engine/README.md#run-the-openai-smoke-script) is optional and makes a live API request.
+4. In the pull request, summarize the change, list the checks you ran, and note any verification gaps.
